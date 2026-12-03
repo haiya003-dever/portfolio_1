@@ -1,0 +1,54 @@
+$(function () {
+  /*header */
+  $(".gnb li").on("mouseover", function () {
+    $(this).addClass("on");
+    $(this).children(".lnb").addClass("on");
+  });
+  $(".gnb li").on("mouseout", function () {
+    $(this).removeClass("on");
+    $(this).children(".lnb").removeClass("on");
+  });
+  $(".lnb li").on("mouseover", function () {
+    $(this).addClass("on");
+  });
+  $(".lnb li").on("mouseout", function () {
+    $(this).removeClass("on");
+  });
+  /*con4 */
+  var swiper = new Swiper("#con4 .mySwiper", {
+    grabCursor: true,
+    loop: true,
+    speed: 1000,
+    slidesPerView: 1,
+    slidesPerGroup: 1,
+
+    effect: "creative",
+    creativeEffect: {
+      prev: {
+        shadow: true,
+        translate: [0, 0, -400],
+      },
+      next: {
+        translate: ["100%", 0, 0],
+      },
+    },
+
+    on: {
+      init: function () {
+        $(".black2 li").removeClass("on").eq(this.realIndex).addClass("on");
+      },
+
+      slideChange: function () {
+        console.log("activeIndex:", this.activeIndex);
+        console.log("realIndex:", this.realIndex);
+
+        $(".black2 li").removeClass("on").eq(this.realIndex).addClass("on");
+      },
+    },
+  });
+  $("#con4 .black2 li").on("mouseenter", function () {
+    let i = $(this).index();
+
+    swiper.slideToLoop(i, 2000);
+  });
+});
