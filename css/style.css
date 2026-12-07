@@ -15,6 +15,9 @@ a {
 header {
   display: flex;
   justify-content: space-between;
+  position: fixed;
+  width: 100%;
+  z-index: 50;
 }
 h1 {
   width: 150px;
@@ -410,6 +413,7 @@ h2 {
   height: 800px;
   padding: 50px 100px;
   position: relative;
+  overflow: hidden;
 }
 #con5 h2 {
   margin-left: 50px;
@@ -425,6 +429,7 @@ h2 {
 h3 {
   font-size: 30px;
   margin-bottom: 10px;
+  opacity: 1;
 }
 
 #con5 ul {
@@ -476,4 +481,311 @@ h3 {
 #con5 span {
   color: white;
   z-index: 1;
+}
+/*con6*/
+#con6 {
+  width: 100%;
+  height: 800px;
+  background-color: #d9d9d9;
+  position: relative;
+  padding-top: 80px;
+  overflow: hidden;
+}
+.wrap2 {
+  width: 90%;
+  margin: 0px auto;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+#con6 h2 {
+  width: calc(100% / 2);
+  height: 600px;
+  line-height: 400px;
+}
+#con6 .wrap2 > div {
+  width: calc(100% / 2);
+  height: 700px;
+  margin-top: 50px;
+}
+#con6 .wrap2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.black4 {
+  width: 85%;
+  height: 300px;
+  background-color: #000;
+  color: white;
+  position: Absolute;
+  right: 0px;
+  bottom: 70px;
+  padding: 0px 100px;
+  z-index: 1;
+}
+.black4 ul {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+}
+.black4 li:nth-of-type(2n) {
+  margin-top: -150px;
+}
+.black4 li {
+  cursor: pointer;
+  transition: color 0.5s;
+}
+.black4 li.on {
+  color: #b69ae6;
+}
+.black4 li div {
+  margin-left: -70px;
+}
+.black4 li:nth-of-type(2n + 1) {
+  margin-bottom: -150px;
+}
+.black4 li:nth-of-type(3) div {
+  margin-left: 0px;
+}
+.black4 li:nth-of-type(4) div {
+  margin-left: -50px;
+}
+/*con7*/
+#con7 {
+  height: 800px;
+  width: 100%;
+  position: relative;
+  background-color: #f2f2f7;
+}
+
+#con7 .wrap3 {
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+#con7 .left2 {
+  height: 100%;
+  width: 40%;
+  display: flex;
+  justify-content: flex-end;
+}
+#con7 .vertical2 {
+  width: 250px;
+  height: 100%;
+  background-color: black;
+  margin-right: 100px;
+}
+#con7 .right2 {
+  width: 60%;
+  height: 100%;
+  padding-top: 100px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-left: 200px;
+}
+.right2 .txt1 {
+  width: 60%;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  margin-left: 250px;
+  margin-top: 100px;
+}
+.right2 h3 {
+  font-size: 40px;
+  margin-bottom: 100px;
+}
+.proposal1 {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  width: 100%;
+  margin-top: 50px;
+}
+#con7 .con7_img1,
+.con7_img2 {
+  width: 300px;
+  position: absolute;
+  height: 400px;
+}
+.con7_img1 {
+  top: 100px;
+  left: 150px;
+}
+
+.con7_img2 {
+  left: 500px;
+  bottom: 100px;
+}
+#con7 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+/*con8*/
+#con8 {
+  display: flex;
+  width: 90%;
+  margin: 100px auto;
+  height: 800px;
+  position: relative;
+}
+.left3 {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.left3 ul,
+.right3 ul {
+  font-size: 30px;
+  font-weight: bold;
+}
+.left3 ul li,
+.right3 ul li {
+  margin-top: 120px;
+}
+.right3 {
+  width: 50%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.right3 li:nth-of-type(2) {
+  color: white;
+}
+#con8 .pic {
+  position: absolute;
+  top: 50px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+#con8 .pic ul li {
+  width: 200px;
+  height: 200px;
+  margin-top: 50px;
+}
+
+#con8 .pic ul li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+#con8 li a:hover {
+  color: #957abc;
+}
+.black5 {
+  width: 35%;
+  height: 250px;
+  background-color: black;
+  position: absolute;
+  z-index: -1;
+  top: 23%;
+  right: 15%;
+  /* transform: translateY(-50%); */
+}
+/*con9*/
+#con9 {
+  width: 100%;
+  height: 800px;
+  background-color: #f2f2f7;
+  position: relative;
+  padding-top: 80px;
+  overflow: hidden;
+}
+
+#con9 .black6 {
+  width: 100%;
+  height: 200px;
+  background-color: black;
+  margin-top: 200px;
+}
+#con9 .wrap4 {
+  display: flex;
+  width: 90%;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  margin-top: 100px;
+}
+#con9 .wrap4 img {
+  width: 300px;
+  height: 200px;
+  object-fit: cover;
+  margin-top: 20px;
+}
+#con9 .app {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  position: absolute;
+  gap: 100px;
+  top: 100px;
+  left: 0px;
+}
+#con9 .app li {
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+}
+#con9 .app li:last-child {
+  margin-top: -50px;
+  width: 45%;
+  height: 80%;
+  object-fit: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+  gap: 10px;
+  align-items: center;
+}
+#con9 .app li img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*con10*/
+#con10 {
+  width: 90%;
+  height: 900px;
+  position: relative;
+  padding-top: 80px;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  padding-bottom: 50px;
+}
+#con10 .wrap5 {
+  width: 40%;
+  text-align: Center;
+}
+#con10 h2 {
+  margin: 50px 0px 30px;
+}
+#con10 .wrap5 img {
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+}
+.black6 {
+  width: 50%;
+  height: 200px;
+  background-color: black;
+}
+#con10 > img {
+  width: 500px;
+  height: 550px;
+  object-fit: cover;
+  position: absolute;
+  bottom: 0;
+  right: 300px;
+  position: absolute;
 }
