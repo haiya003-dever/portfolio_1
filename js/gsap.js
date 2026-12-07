@@ -1,4 +1,23 @@
 gsap.registerPlugin(ScrollTrigger);
+ScrollTrigger.create({
+  start: 0,
+  end: "max",
+  onUpdate: function (self) {
+    if (self.direction === 1) {
+      gsap.to("header", {
+        yPercent: -100,
+        duration: 0.4,
+        overwrite: true,
+      });
+    } else {
+      gsap.to("header", {
+        yPercent: 0,
+        duration: 0.4,
+        overwrite: true,
+      });
+    }
+  },
+});
 /*#con1*/
 gsap
   .timeline()
@@ -57,8 +76,8 @@ gsap.timeline().from("#con2 .black", {
   ease: "none",
   scrollTrigger: {
     trigger: "#con2",
-    start: "top 60%",
-    end: "top 30%",
+    start: "top 70%",
+    end: "top 50%",
     scrub: 1,
   },
 });
@@ -71,7 +90,7 @@ gsap.from("#con2 .txt > ul > li", {
   scrollTrigger: {
     trigger: "#con2 .up",
     start: "top 80%",
-    end: "top 30%",
+    end: "top 60%",
     scrub: 1,
     duration: 1,
   },
@@ -86,9 +105,10 @@ gsap.fromTo(
     ease: "none",
     scrollTrigger: {
       trigger: "#con2",
-      start: "top bottom",
-      end: "bottom top",
+      start: "top 70%;",
+      end: "bottom top;",
       scrub: 1,
+      duration: 1,
     },
   },
 );
@@ -97,7 +117,7 @@ let logo = gsap.timeline({
   scrollTrigger: {
     trigger: "#con3",
     start: "top 90%",
-    end: "bottom 50%",
+    end: "bottom 80%",
     scrub: 3,
   },
 });
@@ -136,14 +156,14 @@ logo.from(
 logo.from("#con3 .purple", {
   y: 200,
   opacity: 0,
-  duration: 2,
-  stagger: 1,
+  duration: 1,
+  // stagger: 1,
 });
 logo.from("#con3 .navy", {
   y: 400,
   opacity: 0,
-  duration: 2,
-  stagger: 1,
+  duration: 1,
+  // stagger: 1,
 });
 /*#con5 */
 gsap.fromTo(
@@ -348,6 +368,11 @@ gsap
     "-=0.7",
   )
   .from("#con9 .app h3", {
+    y: 50,
+    opacity: 0,
+    duration: 0.8,
+  })
+  .from("#con9 .app P", {
     y: 50,
     opacity: 0,
     duration: 0.8,
