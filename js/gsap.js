@@ -386,7 +386,11 @@ gsap
       clipPath: "inset(0 0 100% 0)",
     },
     "-=0.5",
-  );
+  )
+  .from("#con9 .wrap4 img", {
+    opacity: 0,
+    duration: 1,
+  });
 
 /*#con10 */
 gsap.fromTo(
