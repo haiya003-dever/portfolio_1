@@ -51,30 +51,50 @@ $(function () {
 
     swiper.slideToLoop(i, 2000);
   });
-});
-/*con6 */
-var swiper2 = new Swiper("#con6 .mySwiper", {
-  grabCursor: true,
-  loop: true,
-  speed: 1000,
-  effect: "fade",
-  fadeEffect: {
-    crossFade: true,
-  },
 
-  on: {
-    init: function () {
-      $("#con6 .black4 li").removeClass("on").eq(this.realIndex).addClass("on");
+  /*con6 */
+  var swiper2 = new Swiper("#con6 .mySwiper", {
+    grabCursor: true,
+    loop: true,
+    speed: 1000,
+    effect: "fade",
+    fadeEffect: {
+      crossFade: true,
     },
 
-    realIndexChange: function () {
-      $("#con6 .black4 li").removeClass("on").eq(this.realIndex).addClass("on");
+    on: {
+      init: function () {
+        $("#con6 .black4 li")
+          .removeClass("on")
+          .eq(this.realIndex)
+          .addClass("on");
+      },
+
+      realIndexChange: function () {
+        $("#con6 .black4 li")
+          .removeClass("on")
+          .eq(this.realIndex)
+          .addClass("on");
+      },
     },
-  },
-});
+  });
 
-$("#con6 .black4 li").on("mouseenter", function () {
-  let i = $(this).index();
+  $("#con6 .black4 li").on("mouseenter", function () {
+    let i = $(this).index();
 
-  swiper2.slideToLoop(i);
+    swiper2.slideToLoop(i);
+  });
+  /*con8 */
+  $("#con8 .left3 li").on("click", function (e) {
+    e.preventDefault();
+    i = $(this).index();
+    console.log(i);
+    $(".bg").show();
+    $(".bg .modal ul li").hide();
+    $(".bg .modal ul li").eq(i).show();
+  });
+  $("#con8 .modal").on("click", function (e) {
+    e.preventDefault();
+    $(".bg").hide();
+  });
 });

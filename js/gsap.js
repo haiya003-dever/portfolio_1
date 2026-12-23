@@ -26,15 +26,16 @@ gsap
     opacity: 0,
     duration: 1,
   })
+  .from("#con1 img", {
+    clipPath: "inset(100% 0 0 0)",
+    duration: 2,
+  })
   .from("#con1 .left p", {
     y: 200,
     opacity: 0,
     duration: 1,
-  })
-  .from("#con1 img", {
-    clipPath: "inset(100% 0 0 0)",
-    duration: 2,
   });
+
 gsap
   .timeline()
   .from(
@@ -76,8 +77,8 @@ gsap.timeline().from("#con2 .black", {
   ease: "none",
   scrollTrigger: {
     trigger: "#con2",
-    start: "top 70%",
-    end: "top 50%",
+    start: "top 90%",
+    end: "top 60%",
     scrub: 1,
   },
 });
@@ -89,8 +90,8 @@ gsap.from("#con2 .txt > ul > li", {
   ease: "power2.out",
   scrollTrigger: {
     trigger: "#con2 .up",
-    start: "top 80%",
-    end: "top 60%",
+    start: "top 90%",
+    end: "top 70%",
     scrub: 1,
     duration: 1,
   },
@@ -117,7 +118,7 @@ let logo = gsap.timeline({
   scrollTrigger: {
     trigger: "#con3",
     start: "top 90%",
-    end: "bottom 80%",
+    end: "top 60%",
     scrub: 3,
   },
 });
@@ -172,7 +173,7 @@ gsap.fromTo(
     y: 300,
   },
   {
-    y: -700,
+    y: -200,
     ease: "none",
     duration: 1,
     scrollTrigger: {
@@ -215,7 +216,7 @@ gsap
     scrollTrigger: {
       trigger: "#con6",
       start: "top 100% ",
-      end: "bottom 70%",
+      end: "top 60%",
       scrub: 3,
     },
   })
@@ -240,7 +241,7 @@ let team = gsap.timeline({
   scrollTrigger: {
     trigger: "#con7",
     start: "top 100%",
-    end: "bottom 80%",
+    end: "top 60%",
     scrub: 3,
   },
 });
@@ -339,7 +340,8 @@ gsap
   .timeline({
     scrollTrigger: {
       trigger: "#con9",
-      start: "top 20%",
+      start: "top 90%",
+      end: "top 60%",
       toggleActions: "play none none reverse",
     },
   })
@@ -372,11 +374,15 @@ gsap
     opacity: 0,
     duration: 0.8,
   })
-  .from("#con9 .app P", {
-    y: 50,
-    opacity: 0,
-    duration: 0.8,
-  })
+  .from(
+    "#con9 .app p",
+    {
+      y: 50,
+      opacity: 0,
+      duration: 0.8,
+    },
+    "<",
+  )
   .from(
     "#con9 h2",
     {
@@ -386,7 +392,11 @@ gsap
       clipPath: "inset(0 0 100% 0)",
     },
     "-=0.5",
-  );
+  )
+  .from("#con9 .wrap4 img", {
+    opacity: 0,
+    duration: 1,
+  });
 
 /*#con10 */
 gsap.fromTo(
@@ -401,14 +411,14 @@ gsap.fromTo(
     ease: "none",
     scrollTrigger: {
       trigger: "#con10",
-      start: "top 70%",
-      end: "top 30%",
+      start: "top 90%",
+      end: "top 60%",
       scrub: 1,
     },
   },
 );
 gsap.fromTo(
-  "#con10 .black6",
+  "#con10 .black7",
   {
     backgroundColor: "#000000",
   },
@@ -427,8 +437,8 @@ gsap.fromTo(
 let end = gsap.timeline({
   scrollTrigger: {
     trigger: "#con10",
-    start: "top 60%",
-    end: "top top",
+    start: "top 90%",
+    end: "top 70%;",
     scrub: 1,
   },
 });
