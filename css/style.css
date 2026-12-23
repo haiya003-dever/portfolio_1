@@ -4,6 +4,9 @@
   box-sizing: border-box;
   word-break: keep-all;
 }
+body {
+  overflow-x: clip;
+}
 ul {
   list-style: none;
 }
@@ -11,6 +14,7 @@ a {
   color: inherit;
   text-decoration: none;
 }
+
 @media (max-width: 768px) {
   /*header*/
 
@@ -1680,7 +1684,6 @@ a {
     background-color: #f2f2f7;
     position: relative;
     padding-top: 80px;
-    overflow: hidden;
   }
 
   #con9 .black6 {
@@ -1721,14 +1724,15 @@ a {
   }
   #con9 .app li:last-child {
     /* margin-top: -50px; */
-    width: 45%;
-    height: 12rem;
+    width: 30%;
+    height: 10rem;
     object-fit: cover;
     display: flex;
     flex-direction: column;
     justify-content: center;
     color: white;
     gap: 10px;
+    margin-left: 0px;
     align-items: center;
   }
   #con9 .app li img {
@@ -1808,6 +1812,7 @@ a {
 
   header .gnb {
     display: flex;
+    /* width: 70%; */
     margin-top: 50px;
   }
 
@@ -2103,7 +2108,7 @@ a {
     width: 100%;
     justify-content: flex-start;
     height: 200px;
-    gap: 20%;
+    /* gap: 20%; */
     font-family: "Noto Sans KR", sans-serif;
   }
   .left1 img {
@@ -2241,9 +2246,10 @@ a {
   }
   /*con5*/
   #con5 {
-    width: 100%;
+    width: 80%;
+    margin: 50px auto;
     height: 800px;
-    padding: 50px 100px;
+    /* padding: 50px 100px; */
     position: relative;
     overflow: hidden;
   }
@@ -2357,15 +2363,16 @@ a {
     position: Absolute;
     right: 0px;
     bottom: 70px;
-    padding: 0px 100px;
+    /* padding: 0px 100px; */
     z-index: 1;
   }
   .black4 ul {
     display: flex;
-    width: 100%;
+    width: 85%;
     justify-content: space-between;
     align-items: center;
     height: 100%;
+    margin-left: 5%;
   }
   .black4 li:nth-of-type(2n) {
     margin-top: -150px;
@@ -2377,9 +2384,7 @@ a {
   .black4 li.on {
     color: #b69ae6;
   }
-  .black4 li div {
-    margin-left: -70px;
-  }
+
   .black4 li:nth-of-type(2n + 1) {
     margin-bottom: -150px;
   }
@@ -2498,20 +2503,11 @@ a {
   .left3 ul li {
     margin-top: 70px;
   }
-  /* .right3 {
-  width: 50%;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.right3 li:nth-of-type(2) {
-  color: white;
-} */
+
   #con8 .pic {
     position: absolute;
     top: -50px;
-    left: 70%;
+    right: 10%;
     /* transform: translateX(-50%); */
   }
 
@@ -2572,11 +2568,11 @@ a {
     background-color: #f2f2f7;
     position: relative;
     padding-top: 80px;
-    overflow: hidden;
   }
 
   #con9 .black6 {
     width: 100%;
+
     height: 200px;
     background-color: black;
     margin-top: 200px;
@@ -2600,7 +2596,7 @@ a {
     height: 400px;
     display: flex;
     position: absolute;
-    gap: 100px;
+    gap: 5%;
     top: 100px;
     left: 0px;
   }
